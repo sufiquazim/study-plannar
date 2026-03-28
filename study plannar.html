@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="sp.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<div class="dashboard">
+
+  <div class="sidebar">
+    <h2>ACERO</h2>
+    <ul>
+      <li class="active">Dashboard</li>
+      <li>Courses</li>
+      <li>Settings</li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <h1 id="greeting"></h1>
+    <h2 id="welcomeUser"></h2>
+    <p id="date"></p>
+    <p id="clock"></p>
+
+    <div class="stats">
+      <div class="card"><h3>Hours</h3><p id="hours"></p></div>
+      <div class="card"><h3>Performance</h3><p id="performance"></p></div>
+      <div class="card"><h3>Attendance</h3><p id="attendance"></p></div>
+    </div>
+
+    <div class="grid">
+      <div class="box"><canvas id="barChart"></canvas></div>
+      <div class="box"><canvas id="donutChart"></canvas></div>
+
+      <div class="box">
+        <h3>Calendar</h3>
+        <div id="calendar"></div>
+      </div>
+
+      <div class="box">
+        <h3>Progress</h3>
+        <div class="progress"><div style="width:80%"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="mobile-nav">
+  <span>🏠</span>
+  <span>📊</span>
+  <span>➕</span>
+  <span>⚙️</span>
+</div>
+
+<script src="sp.js"></script>
+</body>
+</html>
